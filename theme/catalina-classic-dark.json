@@ -50,8 +50,9 @@
     "input.border": "#303030",
     "input.foreground": "#DDDDDD",
     "inputOption.activeBackground": "#303030",
-    "list.activeSelectionBackground": "#353436",
-    "list.activeSelectionForeground": "#E3E4E4",
+    "list.activeSelectionBackground": "#0854D0",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.focusHighlightForeground": "#9DDDFF",
     "list.hoverBackground": "#252426",
     "list.hoverForeground": "#B2B2B2",
     "list.inactiveSelectionBackground": "#2C2B2D",
@@ -150,7 +151,7 @@
     {
       "scope": "string",
       "settings": {
-        "foreground": "#76BA53"
+        "foreground": "#5FA938"
       }
     },
     {
@@ -285,13 +286,7 @@
       }
     },
     {
-      "scope": [
-        "string.quoted",
-        "string.regexp",
-        "string.interpolated",
-        "string.template",
-        "keyword.other.template"
-      ],
+      "scope": ["keyword.other.template"],
       "settings": {
         "foreground": "#5FA938"
       }
