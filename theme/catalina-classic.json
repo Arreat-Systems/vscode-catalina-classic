@@ -5,7 +5,7 @@
     "Arnis Kemlers"
   ],
   "type": "light",
-  "semanticClass": "theme.macos-classic",
+  "semanticClass": "theme.catalina-classic",
   "semanticHighlighting": false,
   "colors": {
     "activityBar.background": "#ECECEC",
