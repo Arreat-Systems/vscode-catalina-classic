@@ -26,7 +26,7 @@ You can setup settings to get best effect:
   "editor.fontSize": 12,
   "window.autoDetectColorScheme": true,
   "workbench.sideBar.location": "left",
-  "workbench.editor.tabCloseButton": "left",
+  "workbench.editor.tabActionLocation": "left",
   "workbench.editor.showIcons": false,
   "workbench.preferredLightColorTheme": "Catalina Classic",
   "workbench.preferredDarkColorTheme": "Catalina Classic Dark v2",
@@ -41,20 +41,6 @@ You can setup settings to get best effect:
 }
 ```
 
-## Screenshot
-
-### Light
-
-![macos-classic-light](https://github.com/huacnlee/vscode-macos-classic.theme/assets/5518/9d901978-fcd9-4871-95c9-9b513ef94730)
-
-### Dark
-
-![macos-classic-dark](https://github.com/huacnlee/vscode-macos-classic.theme/assets/5518/bc5e4ff4-a569-46ff-a6cc-1fa1d1c1c584)
-
-### Dark v2
-
-![SCR-20231218-j82](https://github.com/huacnlee/vscode-macos-classic.theme/assets/5518/2da6ef86-da52-4b40-a4a1-54eab0dd9c5f)
-
 ## Development Guides
 
 Reference https://code.visualstudio.com/docs/getstarted/theme-color-reference
@@ -64,3 +50,11 @@ Reference https://code.visualstudio.com/docs/getstarted/theme-color-reference
 Catalina Classic continues [macOS Classic](https://github.com/huacnlee/vscode-macos-classic.theme) by Jason Lee, released under the MIT license.
 
 The original author also made macOS Classic themes for [Zed](https://github.com/huacnlee/zed-theme-macos-classic) and [Warp](https://github.com/huacnlee/warp-theme-macos-classic).
+
+The file icons come from [Catalina-reloaded](https://github.com/kem-a/Catalina-reloaded), based on [Os-Catalina-icons](https://github.com/zayronxio/Os-Catalina-icons) by adolfo (zayronxio).
+
+## License
+
+Copyright (C) 2026 Arnis Kemlers. Licensed under the [GNU General Public License v3.0](LICENSE).
+
+This project includes MIT-licensed work from macOS Classic and GPL-3.0 icons from Catalina-reloaded. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
