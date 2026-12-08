@@ -3,13 +3,13 @@
     "_file": {
       "iconPath": "./icons/GenericDocumentIcon.png"
     },
-    "_forder": {
+    "_folder": {
       "iconPath": "./icons/GenericFolderIcon.png"
     },
-    "_openForder": {
+    "_openFolder": {
       "iconPath": "./icons/OpenFolderIcon.png"
     },
-    "_libraryForder": {
+    "_libraryFolder": {
       "iconPath": "./icons/LibraryFolderIcon.png"
     },
     "_code": {
@@ -55,12 +55,16 @@
       "iconPath": "./icons/php.png"
     }
   },
-  "folderExpanded": "_openForder",
-  "folder": "_forder",
+  "folder": "_folder",
+  "folderExpanded": "_openFolder",
   "file": "_file",
   "folderNames": {
-    "node_modules": "_libraryForder",
-    "vendor": "_libraryForder"
+    "node_modules": "_libraryFolder",
+    "vendor": "_libraryFolder"
+  },
+  "folderNamesExpanded": {
+    "node_modules": "_libraryFolder",
+    "vendor": "_libraryFolder"
   },
   "fileExtensions": {
     "c": "_code",
@@ -101,7 +105,41 @@
     "html": "_html",
     "erb": "_html",
     "slim": "_html",
-    "haml": "_html"
+    "haml": "_html",
+    "tsx": "_ts",
+    "mts": "_ts",
+    "cts": "_ts",
+    "mjs": "_js",
+    "cjs": "_js",
+    "sh": "_code",
+    "zsh": "_code",
+    "fish": "_code",
+    "htm": "_html",
+    "xhtml": "_html",
+    "h": "_code",
+    "hpp": "_code",
+    "cc": "_code",
+    "cxx": "_code",
+    "hh": "_code",
+    "m": "_code",
+    "mm": "_code",
+    "swift": "_code",
+    "kt": "_code",
+    "kts": "_code",
+    "cs": "_code",
+    "sql": "_code",
+    "jsonc": "_list",
+    "json5": "_list",
+    "csv": "_list",
+    "tsv": "_list",
+    "svg": "_list",
+    "lock": "_config",
+    "env": "_config",
+    "mdx": "_markdown",
+    "rst": "_markdown",
+    "adoc": "_markdown",
+    "diff": "_text",
+    "patch": "_text"
   },
   "fileNames": {
     "license": "_text",
@@ -110,6 +148,50 @@
     "Makefile": "_config",
     "Rakefile": "_config",
     "Procfile": "_config",
-    "Dockerfile": "_config"
+    "Dockerfile": "_config",
+    ".gitignore": "_config",
+    ".gitattributes": "_config",
+    ".editorconfig": "_config",
+    ".env": "_config",
+    "Brewfile": "_config",
+    "Vagrantfile": "_config",
+    "tsconfig.json": "_config",
+    "jsconfig.json": "_config",
+    "package-lock.json": "_config",
+    "docker-compose.yml": "_config",
+    "docker-compose.yaml": "_config"
+  },
+  "languageIds": {
+    "javascript": "_js",
+    "javascriptreact": "_js",
+    "typescript": "_ts",
+    "typescriptreact": "_ts",
+    "python": "_py",
+    "ruby": "_rb",
+    "go": "_go",
+    "php": "_php",
+    "vue": "_vue",
+    "html": "_html",
+    "markdown": "_markdown",
+    "json": "_list",
+    "jsonc": "_list",
+    "yaml": "_list",
+    "xml": "_list",
+    "shellscript": "_code",
+    "css": "_code",
+    "scss": "_code",
+    "less": "_code",
+    "c": "_code",
+    "cpp": "_code",
+    "rust": "_code",
+    "java": "_code",
+    "swift": "_code",
+    "csharp": "_code",
+    "sql": "_code",
+    "ini": "_config",
+    "properties": "_config",
+    "dockerfile": "_config",
+    "makefile": "_config",
+    "log": "_log"
   }
 }
