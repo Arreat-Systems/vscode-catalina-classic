@@ -1,11 +1,11 @@
 {
   "$schema": "vscode://schemas/color-theme",
-  "name": "Catalina Classic Dark v2",
+  "name": "Catalina Classic Dark",
   "maintainers": [
     "Arnis Kemlers"
   ],
   "type": "dark",
-  "semanticClass": "theme.macos-classic-dark2",
+  "semanticClass": "theme.catalina-classic-dark",
   "semanticHighlighting": false,
   "colors": {
     "activityBar.background": "#262626",

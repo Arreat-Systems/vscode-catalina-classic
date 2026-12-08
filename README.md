@@ -29,7 +29,7 @@ You can setup settings to get best effect:
   "workbench.editor.tabActionLocation": "left",
   "workbench.editor.showIcons": false,
   "workbench.preferredLightColorTheme": "Catalina Classic",
-  "workbench.preferredDarkColorTheme": "Catalina Classic Dark v2",
+  "workbench.preferredDarkColorTheme": "Catalina Classic Dark",
   "workbench.iconTheme": "catalina-classic-icons",
   "editor.renderLineHighlight": "none",
   "editor.minimap.enabled": false,
