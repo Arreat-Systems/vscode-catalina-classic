@@ -1,9 +1,7 @@
 {
   "$schema": "vscode://schemas/color-theme",
   "name": "Catalina Classic Dark",
-  "maintainers": [
-    "Arnis Kemlers"
-  ],
+  "maintainers": ["Arnis Kemlers"],
   "type": "dark",
   "semanticClass": "theme.catalina-classic-dark",
   "semanticHighlighting": false,
@@ -125,19 +123,13 @@
       }
     },
     {
-      "scope": [
-        "strong",
-        "markup.heading.markdown",
-        "markup.bold.markdown"
-      ],
+      "scope": ["strong", "markup.heading.markdown", "markup.bold.markdown"],
       "settings": {
         "fontStyle": "bold"
       }
     },
     {
-      "scope": [
-        "markup.italic.markdown"
-      ],
+      "scope": ["markup.italic.markdown"],
       "settings": {
         "fontStyle": "italic"
       }
@@ -150,11 +142,7 @@
       }
     },
     {
-      "scope": [
-        "comment",
-        "markup.fenced_code",
-        "markup.inline"
-      ],
+      "scope": ["comment", "markup.fenced_code", "markup.inline"],
       "settings": {
         "foreground": "#9E9E9E"
       }
@@ -190,10 +178,7 @@
       }
     },
     {
-      "scope": [
-        "constant.language",
-        "constant.other.color"
-      ],
+      "scope": ["constant.language", "constant.other.color"],
       "settings": {
         "foreground": "#947D00"
       }
@@ -211,11 +196,7 @@
       }
     },
     {
-      "scope": [
-        "meta.tag.structure",
-        "entity.name.tag",
-        "meta.attribute"
-      ],
+      "scope": ["meta.tag.structure", "entity.name.tag", "meta.attribute"],
       "settings": {
         "foreground": "#9A9576"
       }
@@ -280,36 +261,25 @@
       }
     },
     {
-      "scope": [
-        "meta.function-call",
-        "variable.parameter.function"
-      ],
+      "scope": ["meta.function-call", "variable.parameter.function"],
       "settings": {
         "foreground": "#E8E4CF"
       }
     },
     {
-      "scope": [
-        "support.function",
-        "entity.name.function"
-      ],
+      "scope": ["support.function", "entity.name.function"],
       "settings": {
         "foreground": "#C0B298"
       }
     },
     {
-      "scope": [
-        "variable.other.constant",
-        "variable.language.this"
-      ],
+      "scope": ["variable.other.constant", "variable.language.this"],
       "settings": {
         "foreground": "#817E6B"
       }
     },
     {
-      "scope": [
-        "constant.other.symbol"
-      ],
+      "scope": ["constant.other.symbol"],
       "settings": {
         "foreground": "#817E6B"
       }
