@@ -2,7 +2,7 @@
 
 [![vsm-version](https://img.shields.io/visual-studio-marketplace/v/kem-a.theme-catalina-classic?style=flat&label=VS%20Code)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
 
-A macOS native style theme for Visual Studio Code, let it same like TextMate, Safari or others native app in macOS.
+A native macOS style theme for Visual Studio Code, so it looks like TextMate, Safari and other native macOS apps.
 
 - macOS Native style theme (Light and Dark mode);
 - Code Highlight theme (Mac Classic);
@@ -25,18 +25,16 @@ You can setup settings to get best effect:
   "editor.fontFamily": "Menlo, Monaco, Consolas, 'Courier New', monospace",
   "editor.fontSize": 12,
   "window.autoDetectColorScheme": true,
-  "workbench.activityBar.visible": false,
   "workbench.sideBar.location": "left",
   "workbench.editor.tabCloseButton": "left",
   "workbench.editor.showIcons": false,
-  "workbench.sideBar.location": "left",
   "workbench.preferredLightColorTheme": "Catalina Classic",
   "workbench.preferredDarkColorTheme": "Catalina Classic Dark v2",
   "workbench.iconTheme": "catalina-classic-icons",
   "editor.renderLineHighlight": "none",
   "editor.minimap.enabled": false,
   "editor.glyphMargin": false,
-  "editor.renderIndentGuides": true,
+  "editor.guides.indentation": true,
   "editor.selectionHighlight": false,
   "editor.scrollbar.verticalScrollbarSize": 4,
   "editor.scrollbar.horizontalScrollbarSize": 4

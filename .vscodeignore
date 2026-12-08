@@ -1,0 +1,10 @@
+.git/**
+.gitignore
+.vscodeignore
+docs/**
+node_modules/**
+Makefile
+yarn.lock
+package-lock.json
+*.vsix
+**/.DS_Store
