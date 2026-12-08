@@ -1,0 +1,453 @@
+{
+  "iconDefinitions": {
+    "_folder": {
+      "iconPath": "./icons/folder.svg"
+    },
+    "_openFolder": {
+      "iconPath": "./icons/folder-open.svg"
+    },
+    "_folderPackages": {
+      "iconPath": "./icons/applications.svg"
+    },
+    "_folderGithub": {
+      "iconPath": "./icons/folder-github.svg"
+    },
+    "_folderDocs": {
+      "iconPath": "./icons/folder-documents.svg"
+    },
+    "_folderImages": {
+      "iconPath": "./icons/folder-images.svg"
+    },
+    "_folderWeb": {
+      "iconPath": "./icons/folder-html.svg"
+    },
+    "_folderTemplates": {
+      "iconPath": "./icons/folder-templates.svg"
+    },
+    "_folderDownload": {
+      "iconPath": "./icons/folder-download.svg"
+    },
+    "_folderMusic": {
+      "iconPath": "./icons/folder-music.svg"
+    },
+    "_folderVideos": {
+      "iconPath": "./icons/folder-videos.svg"
+    },
+    "_file": {
+      "iconPath": "./icons/text-x-generic.svg"
+    },
+    "_js": {
+      "iconPath": "./icons/text-x-javascript.svg"
+    },
+    "_ts": {
+      "iconPath": "./icons/text-x-typescript.svg"
+    },
+    "_py": {
+      "iconPath": "./icons/text-x-python.svg"
+    },
+    "_rb": {
+      "iconPath": "./icons/text-x-ruby.svg"
+    },
+    "_php": {
+      "iconPath": "./icons/application-x-php.svg"
+    },
+    "_go": {
+      "iconPath": "./icons/text-x-go.svg"
+    },
+    "_rust": {
+      "iconPath": "./icons/text-rust.svg"
+    },
+    "_c": {
+      "iconPath": "./icons/text-x-c.svg"
+    },
+    "_cpp": {
+      "iconPath": "./icons/text-x-c++.svg"
+    },
+    "_h": {
+      "iconPath": "./icons/text-x-chdr.svg"
+    },
+    "_hpp": {
+      "iconPath": "./icons/text-x-c++hdr.svg"
+    },
+    "_java": {
+      "iconPath": "./icons/text-x-java-source.svg"
+    },
+    "_cs": {
+      "iconPath": "./icons/text-x-csharp.svg"
+    },
+    "_kotlin": {
+      "iconPath": "./icons/text-x-kotlin.svg"
+    },
+    "_scala": {
+      "iconPath": "./icons/text-x-scala.svg"
+    },
+    "_swift": {
+      "iconPath": "./icons/text-x-swift.svg"
+    },
+    "_lua": {
+      "iconPath": "./icons/text-x-lua.svg"
+    },
+    "_perl": {
+      "iconPath": "./icons/text-x-perl.svg"
+    },
+    "_haskell": {
+      "iconPath": "./icons/text-x-haskell.svg"
+    },
+    "_r": {
+      "iconPath": "./icons/text-x-r.svg"
+    },
+    "_sql": {
+      "iconPath": "./icons/text-x-sql.svg"
+    },
+    "_css": {
+      "iconPath": "./icons/text-css.svg"
+    },
+    "_less": {
+      "iconPath": "./icons/text-less.svg"
+    },
+    "_sass": {
+      "iconPath": "./icons/text-x-sass.svg"
+    },
+    "_html": {
+      "iconPath": "./icons/text-html.svg"
+    },
+    "_xml": {
+      "iconPath": "./icons/text-xml.svg"
+    },
+    "_vue": {
+      "iconPath": "./icons/text-x-vue.svg"
+    },
+    "_markdown": {
+      "iconPath": "./icons/text-markdown.svg"
+    },
+    "_json": {
+      "iconPath": "./icons/application-json.svg"
+    },
+    "_yaml": {
+      "iconPath": "./icons/application-x-yaml.svg"
+    },
+    "_toml": {
+      "iconPath": "./icons/application-toml.svg"
+    },
+    "_dotenv": {
+      "iconPath": "./icons/text-x-dotenv.svg"
+    },
+    "_git": {
+      "iconPath": "./icons/text-x-gitignore.svg"
+    },
+    "_shell": {
+      "iconPath": "./icons/text-x-script.svg"
+    },
+    "_make": {
+      "iconPath": "./icons/gnome-mime-text-x-makefile.svg"
+    },
+    "_docker": {
+      "iconPath": "./icons/text-dockerfile.svg"
+    },
+    "_patch": {
+      "iconPath": "./icons/text-x-patch.svg"
+    },
+    "_readme": {
+      "iconPath": "./icons/text-x-readme.svg"
+    },
+    "_changelog": {
+      "iconPath": "./icons/text-x-changelog.svg"
+    },
+    "_license": {
+      "iconPath": "./icons/text-x-copying.svg"
+    },
+    "_authors": {
+      "iconPath": "./icons/authors.svg"
+    },
+    "_image": {
+      "iconPath": "./icons/image-x-generic.svg"
+    },
+    "_font": {
+      "iconPath": "./icons/font-x-generic.svg"
+    },
+    "_zip": {
+      "iconPath": "./icons/application-zip.svg"
+    },
+    "_cert": {
+      "iconPath": "./icons/application-certificate.svg"
+    },
+    "_key": {
+      "iconPath": "./icons/application-pgp-keys.svg"
+    },
+    "_lib": {
+      "iconPath": "./icons/application-x-sharedlib.svg"
+    },
+    "_exe": {
+      "iconPath": "./icons/application-executable.svg"
+    },
+    "_csv": {
+      "iconPath": "./icons/text-csv.svg"
+    },
+    "_pdf": {
+      "iconPath": "./icons/gnome-mime-application-pdf.svg"
+    },
+    "_svg": {
+      "iconPath": "./icons/image-svg+xml.svg"
+    },
+    "_video": {
+      "iconPath": "./icons/video-x-generic.svg"
+    },
+    "_audio": {
+      "iconPath": "./icons/audio-x-generic.svg"
+    }
+  },
+  "folder": "_folder",
+  "folderExpanded": "_openFolder",
+  "file": "_file",
+  "folderNames": {
+    "node_modules": "_folderPackages",
+    "vendor": "_folderPackages",
+    ".github": "_folderGithub",
+    "docs": "_folderDocs",
+    "doc": "_folderDocs",
+    "images": "_folderImages",
+    "img": "_folderImages",
+    "icons": "_folderImages",
+    "screenshots": "_folderImages",
+    "public": "_folderWeb",
+    "www": "_folderWeb",
+    "static": "_folderWeb",
+    "templates": "_folderTemplates",
+    "downloads": "_folderDownload",
+    "music": "_folderMusic",
+    "audio": "_folderMusic",
+    "videos": "_folderVideos",
+    "video": "_folderVideos"
+  },
+  "folderNamesExpanded": {
+    "node_modules": "_folderPackages",
+    "vendor": "_folderPackages",
+    ".github": "_folderGithub",
+    "docs": "_folderDocs",
+    "doc": "_folderDocs",
+    "images": "_folderImages",
+    "img": "_folderImages",
+    "icons": "_folderImages",
+    "screenshots": "_folderImages",
+    "public": "_folderWeb",
+    "www": "_folderWeb",
+    "static": "_folderWeb",
+    "templates": "_folderTemplates",
+    "downloads": "_folderDownload",
+    "music": "_folderMusic",
+    "audio": "_folderMusic",
+    "videos": "_folderVideos",
+    "video": "_folderVideos"
+  },
+  "fileExtensions": {
+    "c": "_c",
+    "m": "_c",
+    "cpp": "_cpp",
+    "cc": "_cpp",
+    "cxx": "_cpp",
+    "mm": "_cpp",
+    "h": "_h",
+    "hpp": "_hpp",
+    "hh": "_hpp",
+    "go": "_go",
+    "rb": "_rb",
+    "ru": "_rb",
+    "cr": "_rb",
+    "rs": "_rust",
+    "py": "_py",
+    "java": "_java",
+    "php": "_php",
+    "js": "_js",
+    "jsx": "_js",
+    "es6": "_js",
+    "mjs": "_js",
+    "cjs": "_js",
+    "coffee": "_js",
+    "ts": "_ts",
+    "tsx": "_ts",
+    "mts": "_ts",
+    "cts": "_ts",
+    "vue": "_vue",
+    "css": "_css",
+    "less": "_less",
+    "sass": "_sass",
+    "scss": "_sass",
+    "bash": "_shell",
+    "sh": "_shell",
+    "zsh": "_shell",
+    "fish": "_shell",
+    "md": "_markdown",
+    "markdown": "_markdown",
+    "textile": "_markdown",
+    "rdoc": "_markdown",
+    "mdx": "_markdown",
+    "rst": "_markdown",
+    "adoc": "_markdown",
+    "txt": "_file",
+    "log": "_file",
+    "ini": "_file",
+    "conf": "_file",
+    "properties": "_file",
+    "lock": "_file",
+    "json": "_json",
+    "jsonc": "_json",
+    "json5": "_json",
+    "yml": "_yaml",
+    "yaml": "_yaml",
+    "toml": "_toml",
+    "xml": "_xml",
+    "html": "_html",
+    "htm": "_html",
+    "xhtml": "_html",
+    "erb": "_html",
+    "slim": "_html",
+    "haml": "_html",
+    "swift": "_swift",
+    "kt": "_kotlin",
+    "kts": "_kotlin",
+    "cs": "_cs",
+    "sql": "_sql",
+    "csv": "_csv",
+    "tsv": "_csv",
+    "svg": "_svg",
+    "env": "_dotenv",
+    "diff": "_patch",
+    "patch": "_patch",
+    "scala": "_scala",
+    "sc": "_scala",
+    "lua": "_lua",
+    "pl": "_perl",
+    "pm": "_perl",
+    "hs": "_haskell",
+    "r": "_r",
+    "mk": "_make",
+    "cmake": "_make",
+    "pdf": "_pdf",
+    "png": "_image",
+    "jpg": "_image",
+    "jpeg": "_image",
+    "gif": "_image",
+    "webp": "_image",
+    "bmp": "_image",
+    "ico": "_image",
+    "tif": "_image",
+    "tiff": "_image",
+    "ttf": "_font",
+    "otf": "_font",
+    "woff": "_font",
+    "woff2": "_font",
+    "mp4": "_video",
+    "mov": "_video",
+    "webm": "_video",
+    "mkv": "_video",
+    "avi": "_video",
+    "mp3": "_audio",
+    "wav": "_audio",
+    "ogg": "_audio",
+    "flac": "_audio",
+    "m4a": "_audio",
+    "zip": "_zip",
+    "tar": "_zip",
+    "gz": "_zip",
+    "tgz": "_zip",
+    "bz2": "_zip",
+    "xz": "_zip",
+    "7z": "_zip",
+    "rar": "_zip",
+    "pem": "_cert",
+    "crt": "_cert",
+    "cer": "_cert",
+    "der": "_cert",
+    "key": "_key",
+    "asc": "_key",
+    "gpg": "_key",
+    "so": "_lib",
+    "dylib": "_lib",
+    "dll": "_lib",
+    "exe": "_exe"
+  },
+  "fileNames": {
+    "license": "_license",
+    "license.txt": "_license",
+    "license.md": "_license",
+    "copying": "_license",
+    "readme": "_readme",
+    "readme.md": "_readme",
+    "readme.txt": "_readme",
+    "changelog": "_changelog",
+    "changelog.md": "_changelog",
+    "authors": "_authors",
+    "contributors": "_authors",
+    "package.json": "_json",
+    "package-lock.json": "_json",
+    "tsconfig.json": "_json",
+    "jsconfig.json": "_json",
+    "Gemfile": "_rb",
+    "Rakefile": "_rb",
+    "Brewfile": "_rb",
+    "Vagrantfile": "_rb",
+    "Makefile": "_make",
+    "CMakeLists.txt": "_make",
+    "Dockerfile": "_docker",
+    "docker-compose.yml": "_docker",
+    "docker-compose.yaml": "_docker",
+    ".dockerignore": "_docker",
+    ".gitignore": "_git",
+    ".gitattributes": "_git",
+    ".gitmodules": "_git",
+    ".gitkeep": "_git",
+    ".env": "_dotenv",
+    ".env.local": "_dotenv",
+    ".env.example": "_dotenv",
+    ".env.development": "_dotenv",
+    ".env.production": "_dotenv",
+    ".env.test": "_dotenv",
+    "Procfile": "_file",
+    ".editorconfig": "_file"
+  },
+  "languageIds": {
+    "javascript": "_js",
+    "javascriptreact": "_js",
+    "typescript": "_ts",
+    "typescriptreact": "_ts",
+    "python": "_py",
+    "ruby": "_rb",
+    "go": "_go",
+    "php": "_php",
+    "vue": "_vue",
+    "html": "_html",
+    "markdown": "_markdown",
+    "json": "_json",
+    "jsonc": "_json",
+    "yaml": "_yaml",
+    "xml": "_xml",
+    "shellscript": "_shell",
+    "css": "_css",
+    "scss": "_sass",
+    "less": "_less",
+    "c": "_c",
+    "objective-c": "_c",
+    "cpp": "_cpp",
+    "objective-cpp": "_cpp",
+    "rust": "_rust",
+    "java": "_java",
+    "swift": "_swift",
+    "csharp": "_cs",
+    "sql": "_sql",
+    "ini": "_file",
+    "properties": "_file",
+    "log": "_file",
+    "dockerfile": "_docker",
+    "makefile": "_make",
+    "kotlin": "_kotlin",
+    "scala": "_scala",
+    "lua": "_lua",
+    "perl": "_perl",
+    "haskell": "_haskell",
+    "r": "_r",
+    "dotenv": "_dotenv",
+    "ignore": "_git",
+    "toml": "_toml",
+    "diff": "_patch"
+  }
+}
