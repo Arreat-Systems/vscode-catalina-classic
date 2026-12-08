@@ -1,13 +1,14 @@
 {
   "name": "theme-catalina-classic",
-  "version": "1.7.2",
+  "version": "2.0.0",
   "displayName": "Catalina Classic: macOS Theme",
   "homepage": "https://github.com/kem-a/vscode-catalina-classic",
   "description": "Catalina-era macOS look for VS Code, with the Mac Classic syntax colors. Continued from macOS Classic by Jason Lee.",
   "publisher": "kem-a",
   "license": "MIT",
   "scripts": {
-    "release": "vsce publish"
+    "package": "npx --yes @vscode/vsce@4 package",
+    "release": "npx --yes @vscode/vsce@4 publish"
   },
   "maintainers": [
     "Arnis Kemlers"
@@ -24,7 +25,7 @@
     "url": "https://github.com/kem-a/vscode-catalina-classic/issues"
   },
   "engines": {
-    "vscode": "^1.11.0"
+    "vscode": "^1.70.0"
   },
   "categories": [
     "Themes"
@@ -68,8 +69,5 @@
         "path": "./icon-theme/macos-classic-icons.json"
       }
     ]
-  },
-  "dependencies": {
-    "vsce": "^1.87.1"
   }
 }

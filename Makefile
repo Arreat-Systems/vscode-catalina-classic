@@ -1,8 +1,14 @@
+EXT_DIR := $(lastword $(sort $(wildcard $(HOME)/.vscode/extensions/kem-a.theme-catalina-classic-*)))
+
+.PHONY: package release preview
+
+package:
+	@npx --yes @vscode/vsce@4 package
+
 release:
-	@yarn vsce publish
-	@echo "Open https://marketplace.visualstudio.com/manage/publishers/kem-a to Upload."
+	@npx --yes @vscode/vsce@4 publish
+
 preview:
-	@cp -Rf ./icon-theme ~/.vscode/extensions/kem-a.theme-catalina-classic-*/
-	@cp -Rf ./theme ~/.vscode/extensions/kem-a.theme-catalina-classic-*/
-	@cp -Rf ./package.json ~/.vscode/extensions/kem-a.theme-catalina-classic-*/
-	@echo "Install done, go to VS Code and reload window."
+	@test -n "$(EXT_DIR)" || { echo "Extension is not installed. Run: code --extensionDevelopmentPath=$(CURDIR)"; exit 1; }
+	@cp -Rf ./icon-theme ./theme ./package.json "$(EXT_DIR)/"
+	@echo "Copied to $(EXT_DIR). Reload the VS Code window."
