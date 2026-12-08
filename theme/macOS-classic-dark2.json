@@ -1,8 +1,8 @@
 {
-  "name": "macOS Classic Dark v2",
+  "name": "Catalina Classic Dark v2",
   "author": "Jason Lee",
   "maintainers": [
-    "Jason Lee <huacnlee@gmail.com>"
+    "Arnis Kemlers"
   ],
   "type": "dark",
   "semanticClass": "theme.macos-classic-dark2",

@@ -1,8 +1,8 @@
 {
-  "name": "macOS Classic",
+  "name": "Catalina Classic",
   "author": "Jason Lee",
   "maintainers": [
-    "Jason Lee <huacnlee@gmail.com>"
+    "Arnis Kemlers"
   ],
   "type": "light",
   "semanticClass": "theme.macos-classic",

@@ -1,6 +1,6 @@
-# macOS Classic theme for Visual Studio Code
+# Catalina Classic: macOS theme for Visual Studio Code
 
-[![vsm-version](https://img.shields.io/visual-studio-marketplace/v/huacnlee.theme-macos-classic?style=flat&label=VS%20Code)](https://marketplace.visualstudio.com/items?itemName=huacnlee.theme-macos-classic)
+[![vsm-version](https://img.shields.io/visual-studio-marketplace/v/kem-a.theme-catalina-classic?style=flat&label=VS%20Code)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
 
 A macOS native style theme for Visual Studio Code, let it same like TextMate, Safari or others native app in macOS.
 
@@ -10,9 +10,9 @@ A macOS native style theme for Visual Studio Code, let it same like TextMate, Sa
 
 ## Installation
 
-[Install Now](vscode:extension/huacnlee.theme-macos-classic)
+[Install Now](vscode:extension/kem-a.theme-catalina-classic)
 
-https://marketplace.visualstudio.com/items?itemName=huacnlee.theme-macos-classic
+https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic
 
 ## Usage
 
@@ -30,9 +30,9 @@ You can setup settings to get best effect:
   "workbench.editor.tabCloseButton": "left",
   "workbench.editor.showIcons": false,
   "workbench.sideBar.location": "left",
-  "workbench.preferredLightColorTheme": "macOS Classic",
-  "workbench.preferredDarkColorTheme": "macOS Classic Dark v2",
-  "workbench.iconTheme": "macos-classic-icons",
+  "workbench.preferredLightColorTheme": "Catalina Classic",
+  "workbench.preferredDarkColorTheme": "Catalina Classic Dark v2",
+  "workbench.iconTheme": "catalina-classic-icons",
   "editor.renderLineHighlight": "none",
   "editor.minimap.enabled": false,
   "editor.glyphMargin": false,
@@ -61,11 +61,8 @@ You can setup settings to get best effect:
 
 Reference https://code.visualstudio.com/docs/getstarted/theme-color-reference
 
+## Credits
 
-## Other Tools Themes
+Catalina Classic continues [macOS Classic](https://github.com/huacnlee/vscode-macos-classic.theme) by Jason Lee, released under the MIT license.
 
-- [Zed Theme](https://github.com/huacnlee/zed-theme-macos-classic)
-- [VS Code Theme](https://github.com/huacnlee/vscode-macos-classic.theme)
-- [Warp Theme](https://github.com/huacnlee/warp-theme-macos-classic)
-
-
+The original author also made macOS Classic themes for [Zed](https://github.com/huacnlee/zed-theme-macos-classic) and [Warp](https://github.com/huacnlee/warp-theme-macos-classic).
