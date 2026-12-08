@@ -1,0 +1,75 @@
+{
+  "name": "theme-catalina-classic",
+  "version": "1.7.2",
+  "displayName": "Catalina Classic: macOS Theme",
+  "homepage": "https://github.com/kem-a/vscode-catalina-classic",
+  "description": "Catalina-era macOS look for VS Code, with the Mac Classic syntax colors. Continued from macOS Classic by Jason Lee.",
+  "publisher": "kem-a",
+  "license": "MIT",
+  "scripts": {
+    "release": "vsce publish"
+  },
+  "maintainers": [
+    "Arnis Kemlers"
+  ],
+  "contributors": [
+    "Jason Lee",
+    "Arnis Kemlers"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kem-a/vscode-catalina-classic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kem-a/vscode-catalina-classic/issues"
+  },
+  "engines": {
+    "vscode": "^1.11.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "macOS",
+    "catalina",
+    "classic",
+    "TextMate",
+    "mac",
+    "dark",
+    "theme"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#3c4557",
+    "theme": "light"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Catalina Classic",
+        "uiTheme": "vs",
+        "path": "./theme/macOS-classic.json"
+      },
+      {
+        "label": "Catalina Classic Dark",
+        "uiTheme": "vs-dark",
+        "path": "./theme/macOS-classic-dark.json"
+      },
+      {
+        "label": "Catalina Classic Dark v2",
+        "uiTheme": "vs-dark",
+        "path": "./theme/macOS-classic-dark2.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "catalina-classic-icons",
+        "label": "Catalina Classic Icons",
+        "path": "./icon-theme/macos-classic-icons.json"
+      }
+    ]
+  },
+  "dependencies": {
+    "vsce": "^1.87.1"
+  }
+}
