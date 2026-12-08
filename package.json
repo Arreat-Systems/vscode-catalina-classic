@@ -1,26 +1,27 @@
 {
-  "name": "theme-macos-classic",
+  "name": "theme-catalina-classic",
   "version": "1.7.2",
-  "displayName": "macOS Classic",
-  "homepage": "https://github.com/huacnlee/vscode-macos-classic.theme",
-  "description": "macOS Classic.",
-  "publisher": "huacnlee",
+  "displayName": "Catalina Classic: macOS Theme",
+  "homepage": "https://github.com/kem-a/vscode-catalina-classic",
+  "description": "Catalina-era macOS look for VS Code, with the Mac Classic syntax colors. Continued from macOS Classic by Jason Lee.",
+  "publisher": "kem-a",
   "license": "MIT",
   "scripts": {
     "release": "vsce publish"
   },
   "maintainers": [
-    "Jason Lee <huacnlee@gmail.com>"
+    "Arnis Kemlers"
   ],
   "contributors": [
-    "Jason Lee"
+    "Jason Lee",
+    "Arnis Kemlers"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/huacnlee/vscode-macos-classic.theme.git"
+    "url": "https://github.com/kem-a/vscode-catalina-classic.git"
   },
   "bugs": {
-    "url": "https://github.com/huacnlee/vscode-macos-classic.theme/issues"
+    "url": "https://github.com/kem-a/vscode-catalina-classic/issues"
   },
   "engines": {
     "vscode": "^1.11.0"
@@ -30,6 +31,7 @@
   ],
   "keywords": [
     "macOS",
+    "catalina",
     "classic",
     "TextMate",
     "mac",
@@ -44,33 +46,28 @@
   "contributes": {
     "themes": [
       {
-        "label": "macOS Classic",
+        "label": "Catalina Classic",
         "uiTheme": "vs",
         "path": "./theme/macOS-classic.json"
       },
       {
-        "label": "macOS Classic Dark",
+        "label": "Catalina Classic Dark",
         "uiTheme": "vs-dark",
         "path": "./theme/macOS-classic-dark.json"
       },
       {
-        "label": "macOS Classic Dark v2",
+        "label": "Catalina Classic Dark v2",
         "uiTheme": "vs-dark",
         "path": "./theme/macOS-classic-dark2.json"
       }
     ],
     "iconThemes": [
       {
-        "id": "macos-classic-icons",
-        "label": "macOS Classic icon theme",
+        "id": "catalina-classic-icons",
+        "label": "Catalina Classic Icons",
         "path": "./icon-theme/macos-classic-icons.json"
       }
     ]
-  },
-  "__metadata": {
-    "id": "a9571487-6804-4ad4-badb-1abaefb2a22a",
-    "publisherId": "c13d233e-fd04-45d1-bfb2-da2be17a9a7b",
-    "publisherDisplayName": "Jason Lee"
   },
   "dependencies": {
     "vsce": "^1.87.1"

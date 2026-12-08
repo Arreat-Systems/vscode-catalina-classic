@@ -1,8 +1,8 @@
 release:
 	@yarn vsce publish
-	@echo "Open https://marketplace.visualstudio.com/manage/publishers/huacnlee to Upload."
+	@echo "Open https://marketplace.visualstudio.com/manage/publishers/kem-a to Upload."
 preview:
-	@cp -Rf ./icon-theme ~/.vscode/extensions/huacnlee.theme-macos-classic-*/
-	@cp -Rf ./theme ~/.vscode/extensions/huacnlee.theme-macos-classic-*/
-	@cp -Rf ./package.json ~/.vscode/extensions/huacnlee.theme-macos-classic-*/
+	@cp -Rf ./icon-theme ~/.vscode/extensions/kem-a.theme-catalina-classic-*/
+	@cp -Rf ./theme ~/.vscode/extensions/kem-a.theme-catalina-classic-*/
+	@cp -Rf ./package.json ~/.vscode/extensions/kem-a.theme-catalina-classic-*/
 	@echo "Install done, go to VS Code and reload window."
