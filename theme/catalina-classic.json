@@ -58,6 +58,7 @@
     "list.hoverForeground": "#262426",
     "list.inactiveSelectionBackground": "#DCDCDC",
     "list.inactiveSelectionForeground": "#262426",
+    "modernSideBar.background": "#EAEAEA",
     "modernTab.activeBackground": "#DEDEDE",
     "modernTab.activeForeground": "#24292E",
     "notificationCenterHeader.background": "#F7F7F7",
