@@ -1,6 +1,6 @@
 {
   "name": "theme-catalina-classic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Catalina Classic: macOS Theme",
   "homepage": "https://github.com/Arreat-Systems/vscode-catalina-classic",
   "description": "Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina's system palette.",
