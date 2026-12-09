@@ -18,8 +18,11 @@ A native macOS style theme for Visual Studio Code, so it looks like TextMate, Sa
 
 **Light**
 
+![Catalina Classic light theme](screenshots/light.png)
 
 **Dark**
+
+![Catalina Classic Dark theme](screenshots/dark.png)
 
 
 ## Installation
