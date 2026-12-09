@@ -4,3 +4,4 @@ bin
 *.vsix
 *.log
 docs/
+Pasted*.png
