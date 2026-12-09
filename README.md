@@ -1,11 +1,17 @@
 # Catalina Classic: macOS theme for Visual Studio Code
 
-[![vsm-version](https://img.shields.io/visual-studio-marketplace/v/kem-a.theme-catalina-classic?style=flat&label=VS%20Code)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
+<!-- Row 1: install & reach -->
+[![Install on VS Code Marketplace](https://img.shields.io/badge/Install_on-VS_Code_Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
+[![Marketplace installs](https://vsmarketplacebadges.dev/installs-short/kem-a.theme-catalina-classic.svg?label=installs)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
+![VS Code 1.70+](https://img.shields.io/badge/VS_Code-1.70%2B-informational)
+[![License](https://img.shields.io/github/license/kem-a/vscode-catalina-classic)](https://github.com/kem-a/vscode-catalina-classic/blob/main/LICENSE)
+[![Version](https://img.shields.io/github/package-json/v/kem-a/vscode-catalina-classic)](https://github.com/kem-a/vscode-catalina-classic/blob/main/package.json)
+[![Stars](https://img.shields.io/github/stars/kem-a/vscode-catalina-classic?style=social)](https://github.com/kem-a/vscode-catalina-classic/stargazers)
 
 A native macOS style theme for Visual Studio Code, so it looks like TextMate, Safari and other native macOS apps.
 
 - macOS Native style theme (Light and Dark mode);
-- Code Highlight theme (Mac Classic);
+- Syntax colors based on Xcode 11, in Catalina's system colors;
 - Icon theme;
 
 ## Installation
@@ -44,6 +50,8 @@ You can setup settings to get best effect:
 ## Development Guides
 
 Reference https://code.visualstudio.com/docs/getstarted/theme-color-reference
+
+Both themes' syntax colors, and the UI colors listed in `tools/build_syntax.py`, are generated. Edit the tables in that script, then run `python3 tools/build_syntax.py`. Edits made by hand in `theme/` to those parts are overwritten.
 
 ## Credits
 

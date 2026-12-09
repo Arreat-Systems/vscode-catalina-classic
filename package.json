@@ -1,9 +1,9 @@
 {
   "name": "theme-catalina-classic",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "displayName": "Catalina Classic: macOS Theme",
   "homepage": "https://github.com/kem-a/vscode-catalina-classic",
-  "description": "Catalina-era macOS look for VS Code, with the Mac Classic syntax colors.",
+  "description": "Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina's system palette.",
   "publisher": "kem-a",
   "license": "GPL-3.0-only",
   "scripts": {

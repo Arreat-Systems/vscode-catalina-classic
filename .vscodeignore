@@ -2,6 +2,7 @@
 .gitignore
 .vscodeignore
 docs/**
+tools/**
 node_modules/**
 Makefile
 yarn.lock
