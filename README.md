@@ -14,6 +14,14 @@ A native macOS style theme for Visual Studio Code, so it looks like TextMate, Sa
 - Syntax colors based on Xcode 11, in Catalina's system colors;
 - Icon theme;
 
+## Look & Feel
+
+**Light**
+
+
+**Dark**
+
+
 ## Installation
 
 [Install Now](vscode:extension/kem-a.theme-catalina-classic)
