@@ -1,8 +1,8 @@
 # Catalina Classic: macOS theme for Visual Studio Code
 
 <!-- Row 1: install & reach -->
-[![Install on VS Code Marketplace](https://img.shields.io/badge/Install_on-VS_Code_Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
-[![Marketplace installs](https://vsmarketplacebadges.dev/installs-short/kem-a.theme-catalina-classic.svg?label=installs)](https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic)
+[![Install on VS Code Marketplace](https://img.shields.io/badge/Install_on-VS_Code_Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic)
+[![Marketplace installs](https://vsmarketplacebadges.dev/installs-short/ArreatSystems.theme-catalina-classic.svg?label=installs)](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic)
 ![VS Code 1.70+](https://img.shields.io/badge/VS_Code-1.70%2B-informational)
 [![License](https://img.shields.io/github/license/kem-a/vscode-catalina-classic)](https://github.com/kem-a/vscode-catalina-classic/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/package-json/v/kem-a/vscode-catalina-classic)](https://github.com/kem-a/vscode-catalina-classic/blob/main/package.json)
@@ -27,9 +27,9 @@ A native macOS style theme for Visual Studio Code, so it looks like TextMate, Sa
 
 ## Installation
 
-[Install Now](vscode:extension/kem-a.theme-catalina-classic)
+[Install Now](vscode:extension/ArreatSystems.theme-catalina-classic)
 
-https://marketplace.visualstudio.com/items?itemName=kem-a.theme-catalina-classic
+https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic
 
 ## Usage
 

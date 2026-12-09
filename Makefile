@@ -1,4 +1,4 @@
-EXT_DIR := $(lastword $(sort $(wildcard $(HOME)/.vscode/extensions/kem-a.theme-catalina-classic-*)))
+EXT_DIR := $(lastword $(sort $(wildcard $(HOME)/.vscode/extensions/arreatsystems.theme-catalina-classic-*)))
 
 .PHONY: package release preview
 

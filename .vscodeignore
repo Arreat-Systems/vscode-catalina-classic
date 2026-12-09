@@ -10,3 +10,4 @@ package-lock.json
 *.vsix
 **/.DS_Store
 **/Pasted*.png
+screenshots/**

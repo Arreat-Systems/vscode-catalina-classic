@@ -4,7 +4,7 @@
   "displayName": "Catalina Classic: macOS Theme",
   "homepage": "https://github.com/kem-a/vscode-catalina-classic",
   "description": "Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina's system palette.",
-  "publisher": "kem-a",
+  "publisher": "ArreatSystems",
   "license": "GPL-3.0-only",
   "scripts": {
     "package": "npx --yes @vscode/vsce@4 package",
