@@ -4,9 +4,9 @@
 [![Install on VS Code Marketplace](https://img.shields.io/badge/Install_on-VS_Code_Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic)
 [![Marketplace installs](https://vsmarketplacebadges.dev/installs-short/ArreatSystems.theme-catalina-classic.svg?label=installs)](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic)
 ![VS Code 1.70+](https://img.shields.io/badge/VS_Code-1.70%2B-informational)
-[![License](https://img.shields.io/github/license/kem-a/vscode-catalina-classic)](https://github.com/kem-a/vscode-catalina-classic/blob/main/LICENSE)
-[![Version](https://img.shields.io/github/package-json/v/kem-a/vscode-catalina-classic)](https://github.com/kem-a/vscode-catalina-classic/blob/main/package.json)
-[![Stars](https://img.shields.io/github/stars/kem-a/vscode-catalina-classic?style=social)](https://github.com/kem-a/vscode-catalina-classic/stargazers)
+[![License](https://img.shields.io/github/license/Arreat-Systems/vscode-catalina-classic)](https://github.com/Arreat-Systems/vscode-catalina-classic/blob/main/LICENSE)
+[![Version](https://img.shields.io/github/package-json/v/Arreat-Systems/vscode-catalina-classic)](https://github.com/Arreat-Systems/vscode-catalina-classic/blob/main/package.json)
+[![Stars](https://img.shields.io/github/stars/Arreat-Systems/vscode-catalina-classic?style=social)](https://github.com/Arreat-Systems/vscode-catalina-classic/stargazers)
 
 A native macOS style theme for Visual Studio Code, so it looks like TextMate, Safari and other native macOS apps.
 

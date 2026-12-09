@@ -2,7 +2,7 @@
   "name": "theme-catalina-classic",
   "version": "1.0.0",
   "displayName": "Catalina Classic: macOS Theme",
-  "homepage": "https://github.com/kem-a/vscode-catalina-classic",
+  "homepage": "https://github.com/Arreat-Systems/vscode-catalina-classic",
   "description": "Catalina-era macOS look for VS Code, with Xcode-style syntax colors in Catalina's system palette.",
   "publisher": "ArreatSystems",
   "license": "GPL-3.0-only",
@@ -18,10 +18,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/kem-a/vscode-catalina-classic.git"
+    "url": "https://github.com/Arreat-Systems/vscode-catalina-classic.git"
   },
   "bugs": {
-    "url": "https://github.com/kem-a/vscode-catalina-classic/issues"
+    "url": "https://github.com/Arreat-Systems/vscode-catalina-classic/issues"
   },
   "engines": {
     "vscode": "^1.70.0"
