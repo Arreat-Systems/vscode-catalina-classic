@@ -5,3 +5,4 @@ bin
 *.log
 docs/
 Pasted*.png
+__pycache__

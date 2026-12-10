@@ -97,6 +97,8 @@
     "statusBar.foreground": "#494949",
     "statusBar.noFolderBackground": "#EDEDED",
     "statusBar.noFolderForeground": "#575557",
+    "statusBarItem.prominentBackground": "#0000001A",
+    "statusBarItem.prominentHoverBackground": "#00000029",
     "tab.activeBackground": "#F9F9F9",
     "tab.activeBorder": "#DADADA",
     "tab.activeBorderTop": "#FFFFFF",
