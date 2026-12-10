@@ -1,4 +1,4 @@
-# Catalina Classic: macOS theme for Visual Studio Code
+# <img width="48" height="48" alt="icon" src="https://github.com/user-attachments/assets/ec1e4d07-566f-4667-9aa7-39734427358c" /> Catalina Classic: macOS theme for Visual Studio Code
 
 <!-- Row 1: install & reach -->
 [![Install on VS Code Marketplace](https://img.shields.io/badge/Install_on-VS_Code_Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=ArreatSystems.theme-catalina-classic)
